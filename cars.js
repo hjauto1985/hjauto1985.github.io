@@ -6,6 +6,13 @@
 // 賣掉了：把 sold 改成 true（會顯示「已售出」），或直接刪掉那一段
 const CARS = [
   {
+    id: 102, photos: ["img/car102_p01.jpg","img/car102_p02.jpg","img/car102_p03.jpg","img/car102_p04.jpg","img/car102_p05.jpg","img/car102_p06.jpg","img/car102_p07.jpg","img/car102_p08.jpg","img/car102_p09.jpg"],
+    brand: "Toyota", model: "Yaris 1.5", year: 2011, km: "15 萬多", price: 15.8, type: "掀背",
+    tags: ["認證車"],
+    points: ["1.5 汽油自排，好開好停", "已裝影音主機", "SAVE 第三方認證"],
+    loan: "", sold: false
+  },
+  {
     id: 101, photos: ["img/car101_p01.jpg","img/car101_p02.jpg","img/car101_p03.jpg"],
     brand: "Nissan", model: "iTiida 1.6 旗艦版", year: 2017, km: "9.1 萬", price: 26.8, type: "掀背",
     tags: ["全原廠保養", "旗艦版", "黑色套件"],
