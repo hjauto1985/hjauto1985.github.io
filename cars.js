@@ -99,7 +99,7 @@ const CARS = [
   },
   {
     id: 74, photos: ["img/car74_p01.jpg","img/car74_p02.jpg","img/car74_p03.jpg","img/car74_p04.jpg","img/car74_p05.jpg","img/car74_p06.jpg","img/car74_p07.jpg","img/car74_p08.jpg"], brand: "Mitsubishi", model: "Colt Plus 1.6", year: 2010, km: "20 萬", price: 9.8, type: "掀背",
-    tags: ["耗材已預防性更換"],
+    tags: ["耗材已預防性更換", "安卓機+倒車畫面"],
     points: ["車主長年跑高速公路為主，車況比里程漂亮", "近期更換：水箱＋管路、變速箱油、煞車油", "加裝皮椅套，備用鑰匙已打好", "老實說：天蓬有使用痕跡、右後輪拱漆面較不漂亮"],
     loan: "", sold: false
   },
