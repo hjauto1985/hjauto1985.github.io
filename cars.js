@@ -8,8 +8,8 @@ const CARS = [
   {
     id: 102, photos: ["img/car102_p01.jpg","img/car102_p02.jpg","img/car102_p03.jpg","img/car102_p04.jpg","img/car102_p05.jpg","img/car102_p06.jpg","img/car102_p07.jpg","img/car102_p08.jpg","img/car102_p09.jpg"],
     brand: "Toyota", model: "Yaris 1.5", year: 2011, km: "15 萬多", price: 15.8, type: "掀背",
-    tags: ["認證車"],
-    points: ["1.5 汽油自排，好開好停", "已裝影音主機", "SAVE 第三方認證"],
+    tags: ["認證車", "原鈑件", "無重大事故", "無泡水"],
+    points: ["跑 15 萬多公里", "外觀已重新烤漆", "超好養護的神車"],
     loan: "", sold: false
   },
   {
