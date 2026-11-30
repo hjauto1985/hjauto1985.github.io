@@ -80,12 +80,6 @@ const CARS = [
     loan: "可全額貸", sold: false
   },
   {
-    id: 84, photos: ["img/car84_p01.jpg","img/car84_p02.jpg","img/car84_p03.jpg","img/car84_p04.jpg","img/car84_p05.jpg","img/car84_p06.jpg","img/car84_p07.jpg","img/car84_p08.jpg"], brand: "Toyota", model: "Sienta 1.8", year: 2018, km: "7 萬多", price: 25.5, type: "休旅",
-    tags: ["五人座"],
-    points: ["五人座，空間好用", "里程低，家用通勤都適合"],
-    loan: "", sold: false
-  },
-  {
     id: 93, photos: ["img/car93_p01.jpg","img/car93_p02.jpg","img/car93_p03.jpg","img/car93_p04.jpg","img/car93_p05.jpg","img/car93_p06.jpg","img/car93_p07.jpg","img/car93_p08.jpg","img/car93_p09.jpg","img/car93_p10.jpg","img/car93_p11.jpg"], brand: "Toyota", model: "Yaris 大鴨 1.5", year: 2014, km: "16 萬", price: 22.8, type: "掀背",
     tags: ["認證車", "免頭款"],
     points: ["古銅色鋁圈、尾翼、後下巴，運動化外觀", "影音主機＋倒車畫面", "內裝維護乾淨，前車主很愛惜"],
