@@ -13,11 +13,11 @@ const CARS = [
     loan: "", sold: false
   },
   {
-    id: 101, photos: ["img/car101_p01.jpg","img/car101_p02.jpg","img/car101_p03.jpg"],
-    brand: "Nissan", model: "iTiida 1.6 旗艦版", year: 2017, km: "9.1 萬", price: 26.8, type: "掀背",
-    tags: ["全原廠保養", "旗艦版", "黑色套件"],
-    points: ["iKey 一鍵啟動", "摸門上鎖／解鎖", "定速巡航、恆溫空調", "衛星導航、倒車影像", "黑色套件點綴，質感加分"],
-    loan: "銀行可貸 32.5 萬", sold: false
+    id: 101, photos: ["img/car101_p01.jpg?v=2","img/car101_p02.jpg?v=2","img/car101_p03.jpg?v=2","img/car101_p04.jpg?v=2","img/car101_p05.jpg?v=2","img/car101_p06.jpg?v=2","img/car101_p07.jpg?v=2","img/car101_p08.jpg?v=2","img/car101_p09.jpg?v=2","img/car101_p10.jpg?v=2","img/car101_p11.jpg?v=2","img/car101_p12.jpg?v=2","img/car101_p13.jpg?v=2","img/car101_p14.jpg?v=2","img/car101_p15.jpg?v=2","img/car101_p16.jpg?v=2","img/car101_p17.jpg?v=2"],
+    brand: "Nissan", model: "iTiida 1.6 旗艦版", year: 2017, km: "9 萬", price: 26.8, type: "掀背",
+    tags: ["原鈑件", "原廠保養", "抬頭顯示"],
+    points: ["iKey 一鍵啟動", "摸門上鎖／解鎖", "定速巡航、抬頭顯示", "恆溫空調、後座出風口", "衛星導航、數位電視", "胎壓偵測、倒車影像"],
+    loan: "銀行可貸 32 萬", sold: false
   },
   {
     id: 100, photos: ["img/car100_p01.jpg?v=3","img/car100_p02.jpg?v=3","img/car100_p03.jpg?v=3","img/car100_p04.jpg?v=3","img/car100_p05.jpg?v=3","img/car100_p06.jpg?v=3","img/car100_p07.jpg?v=3","img/car100_p08.jpg?v=3","img/car100_p09.jpg?v=3","img/car100_p10.jpg?v=3","img/car100_p11.jpg?v=3","img/car100_p12.jpg?v=3","img/car100_p13.jpg?v=3","img/car100_p14.jpg?v=3","img/car100_p15.jpg?v=3"],
