@@ -28,7 +28,7 @@ const CARS = [
   },
   {
     id: 99, photos: ["img/car99_p01.jpg?v=2","img/car99_p02.jpg?v=2","img/car99_p03.jpg?v=2","img/car99_p04.jpg?v=2","img/car99_p05.jpg?v=2","img/car99_p06.jpg?v=2","img/car99_p07.jpg?v=2","img/car99_p08.jpg?v=2","img/car99_p09.jpg?v=2"],
-    brand: "Hyundai", model: "i30 1.6", year: 2011, km: "16 萬多", price: null, type: "掀背",
+    brand: "Hyundai", model: "i30 1.6", year: 2011, km: "16 萬多", price: 8.8, type: "掀背",
     tags: ["新入庫", "變速箱已更換"],
     points: ["變速箱已更換", "影音主機支援 Apple CarPlay", "倒車顯影"],
     loan: "", sold: false
