@@ -6,6 +6,13 @@
 // 賣掉了：把 sold 改成 true（會顯示「已售出」），或直接刪掉那一段
 const CARS = [
   {
+    id: 103, photos: ["img/car103_p01.jpg","img/car103_p02.jpg","img/car103_p03.jpg","img/car103_p04.jpg","img/car103_p05.jpg","img/car103_p06.jpg","img/car103_p07.jpg","img/car103_p08.jpg","img/car103_p09.jpg","img/car103_p10.jpg","img/car103_p11.jpg","img/car103_p12.jpg","img/car103_p13.jpg","img/car103_p14.jpg","img/car103_p15.jpg","img/car103_p16.jpg","img/car103_p17.jpg","img/car103_p18.jpg","img/car103_p19.jpg"],
+    brand: "Toyota", model: "Previa 3.5 旗艦款", year: 2015, km: "10 萬", price: 45.8, type: "MPV",
+    tags: ["認證車", "原鈑件"],
+    points: ["iKey 摸門解鎖、全景雙天窗、雙電動滑門、電動尾門", "第三排電動椅＋收折、雙電熱椅、後排獨立冷氣、定速", "升級：八核心安卓機（可連結後螢幕）、抬頭顯示器、D2 高低／軟硬可調避震器、引擎室拉桿", "升級：蜘蛛牌喇叭、桑馬克隔熱紙、大燈翻新、正副駕椅墊海綿"],
+    loan: "銀行可貸 82 萬", sold: false
+  },
+  {
     id: 102, photos: ["img/car102_p01.jpg","img/car102_p02.jpg","img/car102_p03.jpg","img/car102_p04.jpg","img/car102_p05.jpg","img/car102_p06.jpg","img/car102_p07.jpg","img/car102_p08.jpg","img/car102_p09.jpg"],
     brand: "Toyota", model: "Yaris 1.5", year: 2011, km: "15 萬多", price: 15.8, type: "掀背",
     tags: ["認證車", "原鈑件", "無重大事故", "無泡水"],
