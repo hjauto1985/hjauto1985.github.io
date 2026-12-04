@@ -75,7 +75,7 @@ const CARS = [
   },
   {
     id: 97, photos: ["img/car97_p01.jpg","img/car97_p02.jpg","img/car97_p03.jpg","img/car97_p04.jpg","img/car97_p05.jpg","img/car97_p06.jpg","img/car97_p07.jpg","img/car97_p08.jpg","img/car97_p09.jpg","img/car97_p10.jpg"],
-    brand: "Mini", model: "Cooper 1.5T", year: 2015, km: "17 萬", price: 32.8, type: "掀背",
+    brand: "Mini", model: "Cooper 1.5T", year: 2015, km: "17 萬", price: 29.8, type: "掀背",
     tags: ["有近期維修工單"],
     points: ["近期維修工單齊全，保養狀況看得到"],
     loan: "車貸可貸 45 萬", sold: false
