@@ -6,6 +6,13 @@
 // 賣掉了：把 sold 改成 true（會顯示「已售出」），或直接刪掉那一段
 const CARS = [
   {
+    id: 104, photos: ["img/car104_p01.jpg","img/car104_p02.jpg","img/car104_p03.jpg","img/car104_p04.jpg","img/car104_p05.jpg","img/car104_p06.jpg","img/car104_p07.jpg","img/car104_p08.jpg","img/car104_p09.jpg","img/car104_p10.jpg","img/car104_p11.jpg","img/car104_p12.jpg","img/car104_p13.jpg","img/car104_p14.jpg"],
+    brand: "Toyota", model: "Wish 七人座", year: 2015, km: "17 萬多", price: 29.8, type: "MPV",
+    tags: ["七人座", "多媒體主機"],
+    points: ["當初可是制霸計程車產業的車款", "里程 17 萬多公里，皮椅都維護得還不錯", "多媒體主機＋倒車影像、方向盤快控鍵", "後座椅子很新，上方還有冷氣出風口", "好開，底盤沒有異音", "家裡需要七人座、做生意要載貨，後續維修保養又不想花太多錢的，可以參考看看"],
+    loan: "", sold: false
+  },
+  {
     id: 103, photos: ["img/car103_p01.jpg","img/car103_p02.jpg","img/car103_p03.jpg","img/car103_p04.jpg","img/car103_p05.jpg","img/car103_p06.jpg","img/car103_p07.jpg","img/car103_p08.jpg","img/car103_p09.jpg","img/car103_p10.jpg","img/car103_p11.jpg","img/car103_p12.jpg","img/car103_p13.jpg","img/car103_p14.jpg","img/car103_p15.jpg","img/car103_p16.jpg","img/car103_p17.jpg","img/car103_p18.jpg","img/car103_p19.jpg"],
     brand: "Toyota", model: "Previa 3.5 旗艦款", year: 2015, km: "10 萬", price: 45.8, type: "MPV",
     tags: ["認證車", "原鈑件"],
