@@ -68,7 +68,7 @@ const CARS = [
   },
   {
     id: 88, photos: ["img/car88_p01.jpg","img/car88_p02.jpg","img/car88_p03.jpg","img/car88_p04.jpg","img/car88_p05.jpg","img/car88_p06.jpg","img/car88_p07.jpg"],
-    brand: "Toyota", model: "Altis 1.8", year: 2021, km: "7 萬多", price: 39.8, type: "轎車",
+    brand: "Toyota", model: "Altis 1.8", year: 2021, km: "7 萬多", price: 38.8, type: "轎車",
     tags: ["ACC 輔助駕駛"],
     points: ["ACC 主動跟車輔助駕駛", "車內外氣氛好，整理乾淨"],
     loan: "銀行可貸 54 萬", sold: false
