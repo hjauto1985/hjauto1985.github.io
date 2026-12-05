@@ -6,6 +6,13 @@
 // 賣掉了：把 sold 改成 true（會顯示「已售出」），或直接刪掉那一段
 const CARS = [
   {
+    id: 105, photos: ["img/car105_p01.jpg","img/car105_p02.jpg","img/car105_p03.jpg","img/car105_p04.jpg"],
+    brand: "Honda", model: "City 1.5 VTi-S", year: 2015, km: "17 萬多", price: 18.8, type: "轎車",
+    tags: ["認證車", "一手車"],
+    points: ["一手車，全程原廠保養", "里程 17 萬多公里", "方向盤換檔快撥、定速", "電折後視鏡、倒車影像", "方向盤快控鍵"],
+    loan: "", sold: false
+  },
+  {
     id: 104, photos: ["img/car104_p01.jpg","img/car104_p02.jpg","img/car104_p03.jpg","img/car104_p04.jpg","img/car104_p05.jpg","img/car104_p06.jpg","img/car104_p07.jpg","img/car104_p08.jpg","img/car104_p09.jpg","img/car104_p10.jpg","img/car104_p11.jpg","img/car104_p12.jpg","img/car104_p13.jpg","img/car104_p14.jpg"],
     brand: "Toyota", model: "Wish 七人座", year: 2015, km: "17 萬多", price: 29.8, type: "MPV",
     tags: ["七人座", "多媒體主機"],
