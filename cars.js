@@ -123,11 +123,5 @@ const CARS = [
     tags: ["耗材已預防性更換", "安卓機+倒車畫面"],
     points: ["車主長年跑高速公路為主，車況比里程漂亮", "近期更換：水箱＋管路、變速箱油、煞車油", "加裝皮椅套，備用鑰匙已打好", "老實說：天蓬有使用痕跡、右後輪拱漆面較不漂亮"],
     loan: "", sold: false
-  },
-  {
-    id: 94, photos: ["img/car94_p01.jpg","img/car94_p02.jpg","img/car94_p03.jpg","img/car94_p04.jpg","img/car94_p05.jpg","img/car94_p06.jpg","img/car94_p07.jpg","img/car94_p08.jpg","img/car94_p09.jpg","img/car94_p10.jpg"], brand: "Hyundai", model: "Getz 1.3", year: 2005, km: "12 萬多", price: 5.8, type: "掀背", last: true,
-    tags: ["舊換新系列"],
-    points: ["持有稅金便宜", "未來買新車可享有折抵至少 10 萬元補助", "學步車、代步車、買菜車"],
-    loan: "", sold: false
   }
 ];
