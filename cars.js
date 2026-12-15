@@ -104,7 +104,7 @@ const CARS = [
     id: 93, photos: ["img/car93_p01.jpg","img/car93_p02.jpg","img/car93_p03.jpg","img/car93_p04.jpg","img/car93_p05.jpg","img/car93_p06.jpg","img/car93_p07.jpg","img/car93_p08.jpg","img/car93_p09.jpg","img/car93_p10.jpg","img/car93_p11.jpg"], brand: "Toyota", model: "Yaris 大鴨 1.5", year: 2014, km: "16 萬", price: 22.8, type: "掀背",
     tags: ["認證車", "免頭款"],
     points: ["古銅色鋁圈、尾翼、後下巴，運動化外觀", "影音主機＋倒車畫面", "內裝維護乾淨，前車主很愛惜"],
-    loan: "銀行可貸 26 萬，免頭款，還有餘額可周轉", sold: false
+    loan: "銀行可貸 25 萬，免頭款，還有餘額可周轉", sold: false
   },
   {
     id: 85, photos: ["img/car85_p01.jpg","img/car85_p02.jpg","img/car85_p03.jpg","img/car85_p04.jpg","img/car85_p05.jpg","img/car85_p06.jpg","img/car85_p07.jpg","img/car85_p08.jpg","img/car85_p09.jpg","img/car85_p10.jpg","img/car85_p11.jpg","img/car85_p12.jpg","img/car85_p13.jpg"], brand: "Mitsubishi", model: "Colt Plus 1.5", year: 2018, km: "12 萬多", price: 19.8, type: "掀背",
