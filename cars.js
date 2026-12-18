@@ -2,9 +2,17 @@
 // 新增一台車：複製一段 { ... }，改內容，照片放 img/ 資料夾
 // 封面：預設第 1 張（車頭向左 45 度），要換就加 cover: 3（用第 3 張）
 // 價格還沒定：price: null（會顯示「整備中」，排第一台）
+// 里程還沒確認：km: ""（不顯示里程）
 // 要固定排最後：加 last: true
 // 賣掉了：把 sold 改成 true（會顯示「已售出」），或直接刪掉那一段
 const CARS = [
+  {
+    id: 106, photos: ["img/car106_p01.jpg","img/car106_p02.jpg","img/car106_p03.jpg","img/car106_p04.jpg","img/car106_p05.jpg","img/car106_p06.jpg","img/car106_p07.jpg","img/car106_p08.jpg","img/car106_p09.jpg","img/car106_p10.jpg","img/car106_p11.jpg","img/car106_p12.jpg"],
+    brand: "Toyota", model: "Corolla Cross Hybrid", year: 2025, km: "", price: 63.8, type: "休旅",
+    tags: ["認證車", "原鈑件", "油電"],
+    points: ["ACC 主動跟車、車道偏移輔助", "一鍵啟動、方向盤快控鍵", "全數位儀表板、多媒體主機＋倒車影像", "恆溫空調、後座出風口", "行車記錄器"],
+    loan: "", sold: false
+  },
   {
     id: 105, photos: ["img/car105_p01.jpg","img/car105_p02.jpg","img/car105_p03.jpg","img/car105_p04.jpg","img/car105_p05.jpg","img/car105_p06.jpg","img/car105_p07.jpg","img/car105_p08.jpg","img/car105_p09.jpg"],
     brand: "Honda", model: "City 1.5 VTi-S", year: 2015, km: "17 萬多", price: 18.8, type: "轎車",

@@ -172,7 +172,7 @@ footer strong{color:var(--yellow)}
   </div>
 </div>
 
-<script src="cars.js?v=28"></script>
+<script src="cars.js?v=29"></script>
 <script>
 const PHOTOS = 4; // 每台車的照片數（img/car{id}_1.jpg ~ _4.jpg）
 const grid = document.getElementById('grid');
@@ -194,7 +194,7 @@ function render(){
     <article class="card${c.sold ? ' sold' : ''}" data-id="${c.id}">
       <div class="ph"><img src="${photos(c)[0]}" alt="${c.year} ${c.brand} ${c.model}" loading="lazy"><span class="yr">${c.year} 年</span></div>
       <div class="body">
-        <div class="name">${c.brand} ${c.model}<small>${c.type}・跑 ${c.km} 公里</small></div>
+        <div class="name">${c.brand} ${c.model}<small>${c.type}${c.km ? `・跑 ${c.km} 公里` : ''}</small></div>
         <div class="meta">${c.tags.map(t => `<span class="tag">${t}</span>`).join('')}</div>
         <div class="row">${priceHtml(c)}<div class="km">看詳情 →</div></div>
       </div>
@@ -218,7 +218,7 @@ function openCar(id){
   ['prev','next','thumbs'].forEach(i => document.getElementById(i).style.display = multi ? '' : 'none');
   const msg = encodeURIComponent(cur.price == null ? `你好，我想詢問 ${name}` : `你好，我想詢問 ${name}（${cur.price} 萬）`);
   document.getElementById('info').innerHTML = `
-    <h2>${cur.brand} ${cur.model}<small>${cur.year} 年・${cur.type}・跑 ${cur.km} 公里</small></h2>
+    <h2>${cur.brand} ${cur.model}<small>${cur.year} 年・${cur.type}${cur.km ? `・跑 ${cur.km} 公里` : ''}</small></h2>
     ${priceHtml(cur)}
     <div class="meta">${cur.tags.map(t => `<span class="tag">${t}</span>`).join('')}</div>
     <ul>${cur.points.map(p => `<li>${p}</li>`).join('')}</ul>
