@@ -8,7 +8,7 @@
 const CARS = [
   {
     id: 106, photos: ["img/car106_p01.jpg","img/car106_p02.jpg","img/car106_p03.jpg","img/car106_p04.jpg","img/car106_p05.jpg","img/car106_p06.jpg","img/car106_p07.jpg","img/car106_p08.jpg","img/car106_p09.jpg","img/car106_p10.jpg","img/car106_p11.jpg","img/car106_p12.jpg"],
-    brand: "Toyota", model: "Corolla Cross Hybrid", year: 2025, km: "", price: 63.8, type: "休旅",
+    brand: "Toyota", model: "Corolla Cross Hybrid", year: 2025, km: "9 萬 6 千多", price: 63.8, type: "休旅",
     tags: ["認證車", "原鈑件", "油電"],
     points: ["ACC 主動跟車、車道偏移輔助", "一鍵啟動、方向盤快控鍵", "全數位儀表板、多媒體主機＋倒車影像", "恆溫空調、後座出風口", "行車記錄器"],
     loan: "", sold: false
