@@ -10,7 +10,7 @@ const CARS = [
     id: 107, photos: ["img/car107_p01.jpg","img/car107_p02.jpg","img/car107_p03.jpg","img/car107_p04.jpg","img/car107_p05.jpg","img/car107_p06.jpg","img/car107_p07.jpg"],
     brand: "Mazda", model: "3 五門 2.0", year: 2010, km: "13 萬多", price: 9.8, type: "掀背",
     tags: ["天窗", "免鑰匙啟動"],
-    points: ["免鑰匙啟動、定速", "天窗", "安卓機＋倒車畫面", "前後行車記錄器"],
+    points: ["免鑰匙啟動、定速、方向盤換檔撥片", "天窗、皮椅", "安卓機＋倒車畫面、倒車雷達", "前後行車記錄器"],
     loan: "", sold: false
   },
   {
