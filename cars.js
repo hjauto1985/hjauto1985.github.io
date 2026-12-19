@@ -7,6 +7,13 @@
 // 賣掉了：把 sold 改成 true（會顯示「已售出」），或直接刪掉那一段
 const CARS = [
   {
+    id: 107, photos: ["img/car107_p01.jpg","img/car107_p02.jpg","img/car107_p03.jpg","img/car107_p04.jpg","img/car107_p05.jpg","img/car107_p06.jpg","img/car107_p07.jpg"],
+    brand: "Mazda", model: "3 五門 2.0", year: 2010, km: "13 萬多", price: null, type: "掀背",
+    tags: ["天窗", "免鑰匙啟動"],
+    points: ["免鑰匙啟動、定速", "天窗", "安卓機＋倒車畫面", "前後行車記錄器"],
+    loan: "", sold: false
+  },
+  {
     id: 106, photos: ["img/car106_p01.jpg","img/car106_p02.jpg","img/car106_p03.jpg","img/car106_p04.jpg","img/car106_p05.jpg","img/car106_p06.jpg","img/car106_p07.jpg","img/car106_p08.jpg","img/car106_p09.jpg","img/car106_p10.jpg","img/car106_p11.jpg","img/car106_p12.jpg"],
     brand: "Toyota", model: "Corolla Cross Hybrid", year: 2025, km: "9 萬 6 千多", price: 63.8, type: "休旅",
     tags: ["認證車", "原鈑件", "油電"],
