@@ -96,7 +96,7 @@ const CARS = [
     loan: "車貸可貸 45 萬", sold: false
   },
   {
-    id: 62, photos: ["img/car62_p07.jpg","img/car62_p08.jpg","img/car62_p02.jpg","img/car62_p09.jpg","img/car62_p04.jpg","img/car62_p05.jpg","img/car62_p06.jpg"], brand: "Benz", model: "C180 1.6", year: 2013, km: "13 萬", price: 29.8, type: "轎車",
+    id: 62, photos: ["img/car62_p07.jpg","img/car62_p08.jpg","img/car62_p02.jpg","img/car62_p09.jpg","img/car62_p04.jpg","img/car62_p05.jpg","img/car62_p10.jpg","img/car62_p06.jpg"], brand: "Benz", model: "C180 1.6", year: 2013, km: "13 萬", price: 29.8, type: "轎車",
     tags: ["原鈑件", "可全額貸"],
     points: ["7 顆氣囊＋ESP＋ABS＋煞車輔助", "W204 車系 Euro NCAP 成人保護五顆星", "C180 車主多是通勤家用、開車溫和，車況更讓人放心"],
     loan: "可全額貸", sold: false
