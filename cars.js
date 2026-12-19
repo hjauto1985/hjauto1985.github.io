@@ -35,13 +35,6 @@ const CARS = [
     loan: "", sold: false
   },
   {
-    id: 103, photos: ["img/car103_p01.jpg","img/car103_p02.jpg","img/car103_p03.jpg","img/car103_p04.jpg","img/car103_p05.jpg","img/car103_p06.jpg","img/car103_p07.jpg","img/car103_p08.jpg","img/car103_p09.jpg","img/car103_p10.jpg","img/car103_p11.jpg","img/car103_p12.jpg","img/car103_p13.jpg","img/car103_p14.jpg","img/car103_p15.jpg","img/car103_p16.jpg","img/car103_p17.jpg","img/car103_p18.jpg","img/car103_p19.jpg"],
-    brand: "Toyota", model: "Previa 3.5 旗艦款", year: 2015, km: "10 萬", price: 45.8, type: "MPV",
-    tags: ["認證車", "原鈑件"],
-    points: ["iKey 摸門解鎖、全景雙天窗、雙電動滑門、電動尾門", "第三排電動椅＋收折、雙電熱椅、後排獨立冷氣、定速", "升級：八核心安卓機（可連結後螢幕）、抬頭顯示器、D2 高低／軟硬可調避震器、引擎室拉桿", "升級：蜘蛛牌喇叭、桑馬克隔熱紙、大燈翻新、正副駕椅墊海綿"],
-    loan: "銀行可貸 82 萬", sold: false
-  },
-  {
     id: 102, photos: ["img/car102_p01.jpg","img/car102_p02.jpg","img/car102_p03.jpg","img/car102_p04.jpg","img/car102_p05.jpg","img/car102_p06.jpg","img/car102_p07.jpg","img/car102_p08.jpg","img/car102_p09.jpg"],
     brand: "Toyota", model: "Yaris 1.5", year: 2011, km: "15 萬多", price: 15.8, type: "掀背",
     tags: ["認證車", "原鈑件", "無重大事故", "無泡水"],
@@ -64,7 +57,7 @@ const CARS = [
   },
   {
     id: 99, photos: ["img/car99_p01.jpg?v=2","img/car99_p02.jpg?v=2","img/car99_p03.jpg?v=2","img/car99_p04.jpg?v=2","img/car99_p05.jpg?v=2","img/car99_p06.jpg?v=2","img/car99_p07.jpg?v=2","img/car99_p08.jpg?v=2","img/car99_p09.jpg?v=2"],
-    brand: "Hyundai", model: "i30 1.6", year: 2011, km: "16 萬多", price: 8.8, type: "掀背",
+    brand: "Hyundai", model: "i30 1.6", year: 2011, km: "16 萬多", price: 7.5, type: "掀背",
     tags: ["新入庫", "變速箱已更換"],
     points: ["變速箱已更換", "影音主機支援 Apple CarPlay", "倒車顯影"],
     loan: "", sold: false
@@ -94,13 +87,6 @@ const CARS = [
     tags: ["ACC 輔助駕駛"],
     points: ["ACC 主動跟車輔助駕駛", "車內外氣氛好，整理乾淨"],
     loan: "銀行可貸 54 萬", sold: false
-  },
-  {
-    id: 91, photos: ["img/car91_p01.jpg","img/car91_p02.jpg","img/car91_p03.jpg","img/car91_p04.jpg","img/car91_p05.jpg","img/car91_p06.jpg","img/car91_p07.jpg","img/car91_p08.jpg","img/car91_p09.jpg"],
-    brand: "Nissan", model: "Tiida 1.6", year: 2019, km: "9 萬", price: 33.8, type: "掀背",
-    tags: ["認證車", "原鈑件"],
-    points: ["iKey、摸門感應、LED 日行燈", "盲點偵測、定速巡航、Apple CarPlay", "恆溫空調、皮椅、後座分離倒覆", "倒車雷達、電動折疊後視鏡"],
-    loan: "", sold: false
   },
   {
     id: 97, photos: ["img/car97_p01.jpg","img/car97_p02.jpg","img/car97_p03.jpg","img/car97_p04.jpg","img/car97_p05.jpg","img/car97_p06.jpg","img/car97_p07.jpg","img/car97_p08.jpg","img/car97_p09.jpg","img/car97_p10.jpg"],
