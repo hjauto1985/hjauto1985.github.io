@@ -67,7 +67,7 @@ const CARS = [
     brand: "Toyota", model: "C-HR 1.2T 尊爵 AWD", year: 2021, km: "18 萬多", price: 49.8, type: "休旅",
     tags: ["認證車", "原鈑件", "TSS 2.0"],
     points: ["TSS 2.0：ACC 全速域跟車、LTA 車道循跡、PCS 預警防護", "iKey 一鍵啟動、摸門感應", "盲點偵測、360 環景", "恆溫空調、後座出風口、加熱椅", "1.2T 渦輪＋四輪驅動，一年稅金 8,640 元"],
-    loan: "銀行可貸 85 萬，還可找 3～40 萬周轉", sold: false
+    loan: "銀行可貸 85 萬，還可找 3～40 萬周轉", sold: true
   },
   {
     id: 96, photos: ["img/car96_p01.jpg","img/car96_p02.jpg","img/car96_p03.jpg","img/car96_p04.jpg","img/car96_p05.jpg","img/car96_p06.jpg","img/car96_p07.jpg","img/car96_p08.jpg","img/car96_p09.jpg","img/car96_p10.jpg"], brand: "BMW", model: "X4 20i", year: 2018, km: "14 萬", price: 96.8, type: "休旅",
@@ -93,7 +93,7 @@ const CARS = [
     brand: "Mini", model: "Cooper 1.5T", year: 2015, km: "17 萬", price: 29.8, type: "掀背",
     tags: ["有近期維修工單"],
     points: ["近期維修工單齊全，保養狀況看得到"],
-    loan: "車貸可貸 45 萬", sold: false
+    loan: "車貸可貸 45 萬", sold: true
   },
   {
     id: 62, photos: ["img/car62_p07.jpg","img/car62_p08.jpg","img/car62_p02.jpg","img/car62_p09.jpg","img/car62_p04.jpg","img/car62_p05.jpg","img/car62_p10.jpg","img/car62_p06.jpg"], brand: "Benz", model: "C180 1.6", year: 2013, km: "13 萬", price: 29.8, type: "轎車",
