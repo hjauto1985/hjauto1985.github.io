@@ -91,6 +91,8 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdro
 .info li{padding-left:18px;position:relative}
 .info li::before{content:"";position:absolute;left:2px;top:.6em;width:7px;height:7px;border-radius:2px;background:var(--blue)}
 .loan{background:var(--yellow-l);border:1px solid #f1d77a;color:#7a5a12;border-radius:10px;padding:8px 12px;font-size:14px}
+.contact{font-size:15px;line-height:1.8;font-weight:700;color:var(--blue-d)}
+.contact a{color:inherit;text-decoration:underline}
 .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}
 .acts .btn{flex:1;height:46px;font-size:15px}
 .x{position:absolute;right:12px;top:10px;width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:var(--blue-d);font-size:22px;cursor:pointer;z-index:2;box-shadow:0 2px 8px rgba(0,0,0,.15)}
@@ -223,6 +225,7 @@ function openCar(id){
     <div class="meta">${cur.tags.map(t => `<span class="tag">${t}</span>`).join('')}</div>
     <ul>${cur.points.map(p => `<li>${p}</li>`).join('')}</ul>
     ${cur.loan ? `<div class="loan">🏦 ${cur.loan}</div>` : ''}
+    <div class="contact">聯絡阿准：<a href="tel:0938266828">0938-266-828</a><br>官方 LINE：<a href="https://lin.ee/h2yMjrm" target="_blank" rel="noopener">@hj1985</a></div>
     <div class="acts">
       <a class="btn btn-ghost" href="tel:0938266828">📞 打電話</a>
       <a class="btn btn-line" href="https://lin.ee/h2yMjrm" target="_blank" rel="noopener" onclick="navigator.clipboard&&navigator.clipboard.writeText(decodeURIComponent('${msg}'))">LINE 問這台</a>
