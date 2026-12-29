@@ -33,6 +33,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdro
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:40px;padding:0 16px;border-radius:999px;font-weight:700;font-size:14px;border:0;cursor:pointer;white-space:nowrap}
 .btn-gold{background:var(--yellow);color:var(--blue-d)}
 .btn-line{background:var(--line-green);color:#fff}
+.btn-name{background:var(--blue-l);color:var(--blue-d);cursor:default}
 .btn-ghost{background:#fff;color:var(--blue);border:1.5px solid var(--blue)}
 
 /* hero */
@@ -45,6 +46,12 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdro
 .promise{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;font-size:14px}
 .promise span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px 12px;color:var(--blue-d)}
 .promise span::before{content:"✓ ";color:var(--gold);font-weight:900}
+.promise{align-items:center}
+.promise b{color:var(--blue-d);margin-right:2px}
+.notice{margin-top:20px;max-width:760px;background:#fff;border:1px solid var(--line);border-left:4px solid var(--yellow);border-radius:12px;padding:14px 18px}
+.notice h2{font-size:16px;font-weight:900;color:var(--blue-d);margin-bottom:6px}
+.notice ol{padding-left:20px;font-size:14px;display:grid;gap:6px}
+.notice li b{display:block;color:var(--blue-d)}
 
 /* filters */
 .filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:24px 0 20px}
@@ -125,6 +132,7 @@ footer strong{color:var(--yellow)}
   <div class="wrap bar">
     <div class="logo"><b>弘將</b>車業<small>台中北屯</small></div>
     <div class="top-cta">
+      <span class="btn btn-name">阿准</span>
       <a class="btn btn-ghost" href="tel:0938266828">📞 0938-266-828</a>
       <a class="btn btn-line" href="https://lin.ee/h2yMjrm" target="_blank" rel="noopener">LINE 詢問</a>
     </div>
@@ -134,8 +142,15 @@ footer strong{color:var(--yellow)}
 <div class="hero-bg"><div class="wrap">
   <section class="hero">
     <h1><em>推薦車款</em></h1>
-    <p>看到喜歡的、想了解的，直接打電話或傳 LINE，約時間來找阿准看車、試乘。</p>
-    <div class="promise"><span>預約賞車・試乘</span><span>貸款規劃</span><span>舊車換購</span><span>缺點先講在前面</span><span>全省 SAVE 聯盟保固</span><span>協助售後車輛保養維修</span></div>
+    <p>看到喜歡的、想了解的，直接打電話或傳 LINE 預約賞車。</p>
+    <div class="promise"><b>協助</b><span>車貸諮詢</span><span>舊車換購</span><span>SAVE 認證車</span><span>售後車輛保養維修</span></div>
+    <div class="notice">
+      <h2>購買前須知</h2>
+      <ol>
+        <li><b>車價 10 萬以上</b>附第三方認證報告書。</li>
+        <li><b>車價 10 萬內的代步車</b>我們把重點放在引擎、變速箱和實際行駛的車況，所以沒有另外送認證。購買前如果有疑慮，可以自費請 SAVE 來鑑定。</li>
+      </ol>
+    </div>
   </section>
 </div></div>
 
@@ -157,7 +172,7 @@ footer strong{color:var(--yellow)}
 </footer>
 
 <div class="mbar">
-  <a class="btn btn-ghost" href="tel:0938266828">📞 打電話</a>
+  <a class="btn btn-ghost" href="tel:0938266828">📞 打給阿准</a>
   <a class="btn btn-line" href="https://lin.ee/h2yMjrm" target="_blank" rel="noopener">LINE 詢問</a>
 </div>
 
