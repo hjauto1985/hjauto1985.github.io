@@ -127,7 +127,7 @@ const CARS = [
     cert: false, panel: false,
     sell: ["ACC 主動跟車"],
     points: ["ACC 主動跟車輔助駕駛"],
-    notes: ["車內外氣氛好，整理乾淨"],
+    notes: ["有小傷，所以有價差", "車內外氣氛好，整理乾淨"],
     loan: "銀行可貸 54 萬", sold: false
   },
   {
