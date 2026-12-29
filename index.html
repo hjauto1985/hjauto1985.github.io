@@ -72,6 +72,11 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdro
 .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
 .name{font-size:18px;font-weight:700;line-height:1.3;color:var(--blue-d)}
 .name small{display:block;font-size:13px;color:var(--muted);font-weight:500}
+.spec{font-size:14px;color:var(--muted);line-height:1.5;min-height:21px}
+.chk{display:flex;gap:12px;font-size:14px;font-weight:700;color:#1a7f45;line-height:1.5;min-height:21px}
+.chk span::before{content:"✓ "}
+.info .chk:empty{display:none}
+.info h3{font-size:15px;color:var(--blue-d);border-bottom:2px solid var(--yellow);align-self:flex-start;line-height:1.5}
 .meta{display:flex;gap:6px;flex-wrap:wrap}
 .tag{font-size:12px;background:var(--blue-l);color:var(--blue);border-radius:6px;padding:2px 8px;font-weight:500}
 .row{display:flex;align-items:flex-end;justify-content:space-between;margin-top:auto;padding-top:10px;border-top:1px dashed var(--line)}
@@ -148,7 +153,7 @@ footer strong{color:var(--yellow)}
       <h2>購買前須知</h2>
       <ol>
         <li><b>車價 10 萬以上</b>附第三方認證報告書。</li>
-        <li><b>車價 10 萬內的代步車</b>我們把重點放在引擎、變速箱和實際行駛的車況，所以沒有另外送認證。購買前如果有疑慮，可以自費請 SAVE 來鑑定。</li>
+        <li><b>車價 10 萬內的代步車</b>我們把重點放在引擎、變速箱和實際行駛的車況，所以沒有另外送認證。<br>購買前如果有疑慮，可以自費請 SAVE 來鑑定。</li>
       </ol>
     </div>
   </section>
@@ -189,7 +194,7 @@ footer strong{color:var(--yellow)}
   </div>
 </div>
 
-<script src="cars.js?v=38"></script>
+<script src="cars.js?v=39"></script>
 <script>
 const PHOTOS = 4; // 每台車的照片數（img/car{id}_1.jpg ~ _4.jpg）
 const grid = document.getElementById('grid');
@@ -200,6 +205,13 @@ const photos = c => {
   return [ps[k], ...ps.filter((_, i) => i !== k)];
 };
 
+// 公版四欄：A 品牌＋車型＋CC／B 版本＋里程／C 認證車＋原鈑件／D 銷售賣點
+const title = c => `${c.brand} ${c.name}`;
+const spec = c => [c.trim, c.km ? `跑 ${c.km}公里` : ''].filter(Boolean).join('・');
+const checks = c => [c.cert && '認證車', c.panel && '原鈑件'].filter(Boolean).map(t => `<span>${t}</span>`).join('');
+const sells = c => c.sell.map(t => `<span class="tag">${t}</span>`).join('');
+const block = (h, a) => a.length ? `<h3>${h}</h3><ul>${a.map(p => `<li>${p}</li>`).join('')}</ul>` : '';
+
 // 價格空白＝整備中
 function priceHtml(c){ return c.price == null ? '<div class="price prep">整備中</div>' : `<div class="price">${c.price}<small>萬</small></div>`; }
 function render(){
@@ -209,10 +221,12 @@ function render(){
   const list = [...CARS].sort((a,b) => (a.sold - b.sold) || (pv(a) - pv(b)));
   grid.innerHTML = list.map(c => `
     <article class="card${c.sold ? ' sold' : ''}" data-id="${c.id}">
-      <div class="ph"><img src="${photos(c)[0]}" alt="${c.year} ${c.brand} ${c.model}" loading="lazy"><span class="yr">${c.year} 年</span></div>
+      <div class="ph"><img src="${photos(c)[0]}" alt="${c.year} ${title(c)}" loading="lazy"><span class="yr">${c.year} 年</span></div>
       <div class="body">
-        <div class="name">${c.brand} ${c.model}<small>${c.type}${c.km ? `・跑 ${c.km} 公里` : ''}</small></div>
-        <div class="meta">${c.tags.map(t => `<span class="tag">${t}</span>`).join('')}</div>
+        <div class="name">${title(c)}</div>
+        <div class="spec">${spec(c)}</div>
+        <div class="chk">${checks(c)}</div>
+        <div class="meta">${sells(c)}</div>
         <div class="row">${priceHtml(c)}<div class="km">看詳情 →</div></div>
       </div>
     </article>`).join('');
@@ -228,17 +242,19 @@ function show(i){
 }
 function openCar(id){
   cur = CARS.find(c => c.id === id);
-  const name = `${cur.year} ${cur.brand} ${cur.model}`;
+  const name = `${cur.year} ${title(cur)}`;
   document.getElementById('mImg').alt = name;
   document.getElementById('thumbs').innerHTML = photos(cur).map((p,k) => `<img src="${p}" data-k="${k}" alt="">`).join('');
   const multi = photos(cur).length > 1;
   ['prev','next','thumbs'].forEach(i => document.getElementById(i).style.display = multi ? '' : 'none');
   const msg = encodeURIComponent(cur.price == null ? `你好，我想詢問 ${name}` : `你好，我想詢問 ${name}（${cur.price} 萬）`);
   document.getElementById('info').innerHTML = `
-    <h2>${cur.brand} ${cur.model}<small>${cur.year} 年・${cur.type}${cur.km ? `・跑 ${cur.km} 公里` : ''}</small></h2>
+    <h2>${title(cur)}<small>${cur.year} 年・${cur.type}</small><small>${spec(cur)}</small></h2>
     ${priceHtml(cur)}
-    <div class="meta">${cur.tags.map(t => `<span class="tag">${t}</span>`).join('')}</div>
-    <ul>${cur.points.map(p => `<li>${p}</li>`).join('')}</ul>
+    <div class="chk">${checks(cur)}</div>
+    <div class="meta">${sells(cur)}</div>
+    ${block('車輛配備', cur.points)}
+    ${block('車況說明', cur.notes)}
     ${cur.loan ? `<div class="loan">🏦 ${cur.loan}</div>` : ''}
     <div class="contact">聯絡阿准：<a href="tel:0938266828">0938-266-828</a><br>官方 LINE：<a href="https://lin.ee/h2yMjrm" target="_blank" rel="noopener">@hj1985</a></div>
     <div class="acts">
