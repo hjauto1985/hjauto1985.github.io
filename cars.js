@@ -9,6 +9,7 @@
 //   C = cert 認證車 / panel 原鈑件：true 打勾，false 沒有，null 等阿准勾選（只有 true 會顯示）
 //   D = sell 銷售賣點（最多 2 個：一手車、原廠保養、重點配備、升級配備…）
 // 詳情頁：points = 車輛配備（介紹重點），notes = 車況說明；model 是全名，給晨報等工具用
+// 車照右上角標記：加 badge: "福利價"（不寫就不顯示）
 // 賣掉了：把 sold 改成 true（會顯示「已售出」），或直接刪掉那一段
 const CARS = [
   {
@@ -121,7 +122,7 @@ const CARS = [
   },
   {
     id: 88, photos: ["img/car88_p01.jpg","img/car88_p02.jpg","img/car88_p03.jpg","img/car88_p04.jpg","img/car88_p05.jpg","img/car88_p06.jpg","img/car88_p07.jpg"],
-    brand: "Toyota", model: "Altis 1.8", year: 2021, km: "7 萬多", price: 38.8, type: "轎車",
+    brand: "Toyota", model: "Altis 1.8", year: 2021, km: "7 萬多", price: 36.8, badge: "福利價", type: "轎車",
     name: "Altis 1.8", trim: "",
     cert: false, panel: false,
     sell: ["ACC 主動跟車"],
