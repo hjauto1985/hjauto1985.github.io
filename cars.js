@@ -5,9 +5,9 @@
 // 里程還沒確認：km: ""（不顯示里程）
 // 要固定排最後：加 last: true
 // 卡片公版四欄：
-//   A = brand + name（車型＋CC 數）  B = trim（版本，沒有就留 ""）+ km（里程）
-//   C = cert 認證車 / panel 原鈑件：true 打勾，false 沒有，null 等阿准勾選（只有 true 會顯示）
-//   D = sell 銷售賣點（最多 2 個：一手車、原廠保養、重點配備、升級配備…）
+//   A = brand + name（車型＋CC 數）  B = trim（版本，沒有就留 ""）+ km（里程，一律寫「x 萬多」）
+//   C = cert 認證車 / panel 原鈑件：true 打勾，false 沒有，null 等阿准勾選（只有 true 會顯示）；oneOwner 一手車、oemService 原廠保養 也放這列
+//   D = sell 銷售賣點（最多 2 個：重點配備、升級配備、整備內容…）
 // 詳情頁：points = 車輛配備（介紹重點），notes = 車況說明；model 是全名，給晨報等工具用
 // 車照右上角標記：加 badge: "福利價"（不寫就不顯示）
 // 賣掉了：把 sold 改成 true（會顯示「已售出」），或直接刪掉那一段
@@ -24,7 +24,7 @@ const CARS = [
   },
   {
     id: 106, photos: ["img/car106_p01.jpg","img/car106_p02.jpg","img/car106_p03.jpg","img/car106_p04.jpg","img/car106_p05.jpg","img/car106_p06.jpg","img/car106_p07.jpg","img/car106_p08.jpg","img/car106_p09.jpg","img/car106_p10.jpg","img/car106_p11.jpg","img/car106_p12.jpg"],
-    brand: "Toyota", model: "Corolla Cross Hybrid", year: 2025, km: "9 萬 6 千多", price: 63.8, type: "休旅",
+    brand: "Toyota", model: "Corolla Cross Hybrid", year: 2025, km: "9 萬多", price: 63.8, type: "休旅",
     name: "Corolla Cross 1.8", trim: "Hybrid 油電",
     cert: true, panel: true,
     sell: ["ACC 主動跟車", "全數位儀表板"],
@@ -36,10 +36,10 @@ const CARS = [
     id: 105, photos: ["img/car105_p01.jpg","img/car105_p02.jpg","img/car105_p03.jpg","img/car105_p04.jpg","img/car105_p05.jpg","img/car105_p06.jpg","img/car105_p07.jpg","img/car105_p08.jpg","img/car105_p09.jpg"],
     brand: "Honda", model: "City 1.5 VTi-S", year: 2015, km: "17 萬多", price: 18.8, type: "轎車",
     name: "City 1.5", trim: "VTi-S",
-    cert: true, panel: false,
-    sell: ["一手車", "原廠保養"],
+    cert: true, panel: false, oneOwner: true, oemService: true,
+    sell: ["方向盤換檔快撥", "倒車影像"],
     points: ["方向盤換檔快撥、定速", "電折後視鏡、倒車影像", "方向盤快控鍵"],
-    notes: ["一手車，全程原廠保養"],
+    notes: [],
     loan: "", sold: false
   },
   {
@@ -57,29 +57,29 @@ const CARS = [
     brand: "Toyota", model: "Yaris 1.5", year: 2011, km: "15 萬多", price: 15.8, type: "掀背",
     name: "Yaris 1.5", trim: "",
     cert: true, panel: true,
-    sell: ["無重大事故", "無泡水"],
-    points: [],
-    notes: ["外觀已重新烤漆", "超好養護的神車"],
+    sell: ["全車烤漆", "安卓機+倒車+行車記錄器"],
+    points: ["安卓機＋倒車畫面", "行車記錄器"],
+    notes: ["全車烤漆", "超好養護的神車"],
     loan: "", sold: false
   },
   {
     id: 101, photos: ["img/car101_p01.jpg?v=2","img/car101_p02.jpg?v=2","img/car101_p03.jpg?v=2","img/car101_p04.jpg?v=2","img/car101_p05.jpg?v=2","img/car101_p06.jpg?v=2","img/car101_p07.jpg?v=2","img/car101_p08.jpg?v=2","img/car101_p09.jpg?v=2","img/car101_p10.jpg?v=2","img/car101_p11.jpg?v=2","img/car101_p12.jpg?v=2","img/car101_p13.jpg?v=2","img/car101_p14.jpg?v=2","img/car101_p15.jpg?v=2","img/car101_p16.jpg?v=2","img/car101_p17.jpg?v=2"],
-    brand: "Nissan", model: "iTiida 1.6 旗艦版", year: 2017, km: "9 萬", price: 26.8, type: "掀背",
+    brand: "Nissan", model: "iTiida 1.6 旗艦版", year: 2017, km: "9 萬多", price: 26.8, type: "掀背",
     name: "iTiida 1.6", trim: "旗艦版",
-    cert: true, panel: true,
-    sell: ["一手車", "原廠保養"],
+    cert: true, panel: true, oneOwner: true, oemService: true,
+    sell: ["抬頭顯示", "一鍵啟動"],
     points: ["iKey 一鍵啟動", "摸門上鎖／解鎖", "定速巡航、抬頭顯示", "恆溫空調、後座出風口", "衛星導航、數位電視", "胎壓偵測、倒車影像"],
-    notes: ["一手車，原廠保養"],
+    notes: [],
     loan: "銀行可貸 32 萬", sold: false
   },
   {
     id: 100, photos: ["img/car100_p01.jpg?v=4","img/car100_p12.jpg?v=4","img/car100_p13.jpg?v=4","img/car100_p14.jpg?v=4","img/car100_p15.jpg?v=4","img/car100_p02.jpg?v=4","img/car100_p03.jpg?v=4","img/car100_p04.jpg?v=4","img/car100_p05.jpg?v=4","img/car100_p06.jpg?v=4","img/car100_p07.jpg?v=4","img/car100_p08.jpg?v=4","img/car100_p09.jpg?v=4","img/car100_p10.jpg?v=4","img/car100_p11.jpg?v=4"],
     brand: "Ford", model: "Kuga 2.0T 旗艦版 4WD", year: 2014, km: "13 萬多", price: 18.8, type: "休旅",
     name: "Kuga 2.0T", trim: "旗艦版 4WD",
-    cert: true, panel: true,
-    sell: ["一手車", "原廠保養"],
+    cert: true, panel: true, oneOwner: true, oemService: true,
+    sell: ["ACC 主動跟車", "全景天窗"],
     points: ["ACC 主動跟車、車道偏離警示、盲點偵測", "路邊停車輔助", "全景天窗、電動尾門", "後座出風口", "2.0T 渦輪＋四輪驅動"],
-    notes: ["一手車，原廠保養", "差速器、ABS 通病已更換"],
+    notes: ["差速器、ABS 通病已更換"],
     loan: "", sold: false
   },
   {
@@ -103,7 +103,7 @@ const CARS = [
     loan: "銀行可貸 85 萬，還可找 3～40 萬周轉", sold: true
   },
   {
-    id: 96, photos: ["img/car96_p01.jpg","img/car96_p02.jpg","img/car96_p03.jpg","img/car96_p04.jpg","img/car96_p05.jpg","img/car96_p06.jpg","img/car96_p07.jpg","img/car96_p08.jpg","img/car96_p09.jpg","img/car96_p10.jpg"], brand: "BMW", model: "X4 20i", year: 2018, km: "14 萬", price: 96.8, type: "休旅",
+    id: 96, photos: ["img/car96_p01.jpg","img/car96_p02.jpg","img/car96_p03.jpg","img/car96_p04.jpg","img/car96_p05.jpg","img/car96_p06.jpg","img/car96_p07.jpg","img/car96_p08.jpg","img/car96_p09.jpg","img/car96_p10.jpg"], brand: "BMW", model: "X4 20i", year: 2018, km: "14 萬多", price: 96.8, type: "休旅",
     name: "X4 2.0", trim: "20i",
     cert: true, panel: true,
     sell: ["電動尾門", "盲點偵測"],
@@ -112,7 +112,7 @@ const CARS = [
     loan: "", sold: false
   },
   {
-    id: 92, photos: ["img/car92_p01.jpg","img/car92_p02.jpg","img/car92_p03.jpg","img/car92_p04.jpg","img/car92_p05.jpg","img/car92_p06.jpg","img/car92_p07.jpg","img/car92_p08.jpg","img/car92_p09.jpg","img/car92_p10.jpg","img/car92_p11.jpg","img/car92_p12.jpg"], brand: "BMW", model: "X6 35i", year: 2017, km: "17 萬", price: 69.8, type: "休旅",
+    id: 92, photos: ["img/car92_p01.jpg","img/car92_p02.jpg","img/car92_p03.jpg","img/car92_p04.jpg","img/car92_p05.jpg","img/car92_p06.jpg","img/car92_p07.jpg","img/car92_p08.jpg","img/car92_p09.jpg","img/car92_p10.jpg","img/car92_p11.jpg","img/car92_p12.jpg"], brand: "BMW", model: "X6 35i", year: 2017, km: "17 萬多", price: 69.8, type: "休旅",
     name: "X6 3.0", trim: "35i",
     cert: true, panel: true,
     sell: ["原廠紅內裝", "天窗"],
@@ -132,7 +132,7 @@ const CARS = [
   },
   {
     id: 97, photos: ["img/car97_p01.jpg","img/car97_p02.jpg","img/car97_p03.jpg","img/car97_p04.jpg","img/car97_p05.jpg","img/car97_p06.jpg","img/car97_p07.jpg","img/car97_p08.jpg","img/car97_p09.jpg","img/car97_p10.jpg"],
-    brand: "Mini", model: "Cooper 1.5T", year: 2015, km: "17 萬", price: 29.8, type: "掀背",
+    brand: "Mini", model: "Cooper 1.5T", year: 2015, km: "17 萬多", price: 29.8, type: "掀背",
     name: "Cooper 1.5T", trim: "",
     cert: null, panel: null,
     sell: ["有近期維修工單"],
@@ -141,7 +141,7 @@ const CARS = [
     loan: "車貸可貸 45 萬", sold: true
   },
   {
-    id: 62, photos: ["img/car62_p07.jpg","img/car62_p08.jpg","img/car62_p02.jpg","img/car62_p09.jpg","img/car62_p04.jpg","img/car62_p05.jpg","img/car62_p10.jpg","img/car62_p06.jpg"], brand: "Benz", model: "C180 1.6", year: 2013, km: "13 萬", price: 29.8, type: "轎車",
+    id: 62, photos: ["img/car62_p07.jpg","img/car62_p08.jpg","img/car62_p02.jpg","img/car62_p09.jpg","img/car62_p04.jpg","img/car62_p05.jpg","img/car62_p10.jpg","img/car62_p06.jpg"], brand: "Benz", model: "C180 1.6", year: 2013, km: "13 萬多", price: 29.8, type: "轎車",
     name: "C180 1.6", trim: "",
     cert: true, panel: true,
     sell: ["7 顆氣囊", "可全額貸"],
@@ -150,7 +150,7 @@ const CARS = [
     loan: "可全額貸", sold: false
   },
   {
-    id: 93, photos: ["img/car93_p01.jpg","img/car93_p02.jpg","img/car93_p03.jpg","img/car93_p04.jpg","img/car93_p05.jpg","img/car93_p06.jpg","img/car93_p07.jpg","img/car93_p08.jpg","img/car93_p09.jpg","img/car93_p10.jpg","img/car93_p11.jpg"], brand: "Toyota", model: "Yaris 大鴨 1.5", year: 2014, km: "16 萬", price: 22.8, type: "掀背",
+    id: 93, photos: ["img/car93_p01.jpg","img/car93_p02.jpg","img/car93_p03.jpg","img/car93_p04.jpg","img/car93_p05.jpg","img/car93_p06.jpg","img/car93_p07.jpg","img/car93_p08.jpg","img/car93_p09.jpg","img/car93_p10.jpg","img/car93_p11.jpg"], brand: "Toyota", model: "Yaris 大鴨 1.5", year: 2014, km: "16 萬多", price: 22.8, type: "掀背",
     name: "Yaris 大鴨 1.5", trim: "",
     cert: true, panel: null,
     sell: ["免頭款", "運動化外觀"],
@@ -161,8 +161,8 @@ const CARS = [
   {
     id: 85, photos: ["img/car85_p01.jpg","img/car85_p02.jpg","img/car85_p03.jpg","img/car85_p04.jpg","img/car85_p05.jpg","img/car85_p06.jpg","img/car85_p07.jpg","img/car85_p08.jpg","img/car85_p09.jpg","img/car85_p10.jpg","img/car85_p11.jpg","img/car85_p12.jpg","img/car85_p13.jpg"], brand: "Mitsubishi", model: "Colt Plus 1.5", year: 2018, km: "12 萬多", price: 19.8, type: "掀背",
     name: "Colt Plus 1.5", trim: "",
-    cert: true, panel: true,
-    sell: ["一手車", "免頭款"],
+    cert: true, panel: true, oneOwner: true,
+    sell: ["免頭款", "盲點偵測"],
     points: ["iKey 摸門感應＋一鍵啟動、盲點偵測", "數位儀表板", "行車記錄器＋倒車影像"],
     notes: ["第三方認證：原鈑件，無重大事故"],
     loan: "銀行可貸 26 萬，免頭款，還有餘額可周轉", sold: false
@@ -177,7 +177,7 @@ const CARS = [
     loan: "", sold: false
   },
   {
-    id: 74, photos: ["img/car74_p01.jpg","img/car74_p02.jpg","img/car74_p03.jpg","img/car74_p04.jpg","img/car74_p05.jpg","img/car74_p06.jpg","img/car74_p07.jpg","img/car74_p08.jpg"], brand: "Mitsubishi", model: "Colt Plus 1.6", year: 2010, km: "20 萬", price: 8.8, type: "掀背",
+    id: 74, photos: ["img/car74_p01.jpg","img/car74_p02.jpg","img/car74_p03.jpg","img/car74_p04.jpg","img/car74_p05.jpg","img/car74_p06.jpg","img/car74_p07.jpg","img/car74_p08.jpg"], brand: "Mitsubishi", model: "Colt Plus 1.6", year: 2010, km: "20 萬多", price: 8.8, type: "掀背",
     name: "Colt Plus 1.6", trim: "",
     cert: false, panel: null,
     sell: ["耗材已預防性更換", "安卓機＋倒車畫面"],

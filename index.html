@@ -76,8 +76,8 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdro
 .name{font-size:18px;font-weight:700;line-height:1.3;color:var(--blue-d)}
 .name small{display:block;font-size:13px;color:var(--muted);font-weight:500}
 .spec{font-size:14px;color:var(--muted);line-height:1.5;min-height:21px}
-.chk{display:flex;gap:12px;font-size:14px;font-weight:700;color:#1a7f45;line-height:1.5;min-height:21px}
-.chk span::before{content:"✓ "}
+.chk{display:flex;gap:6px;white-space:nowrap;font-size:13px;font-weight:700;color:#1a7f45;line-height:1.5;min-height:21px}
+.chk span::before{content:"✓"}
 .info .chk:empty{display:none}
 .info h3{font-size:15px;color:var(--blue-d);border-bottom:2px solid var(--yellow);align-self:flex-start;line-height:1.5}
 .meta{display:flex;gap:6px;flex-wrap:wrap}
@@ -198,7 +198,7 @@ footer strong{color:var(--yellow)}
   </div>
 </div>
 
-<script src="cars.js?v=43"></script>
+<script src="cars.js?v=44"></script>
 <script>
 const PHOTOS = 4; // 每台車的照片數（img/car{id}_1.jpg ~ _4.jpg）
 const grid = document.getElementById('grid');
@@ -212,7 +212,7 @@ const photos = c => {
 // 公版四欄：A 品牌＋車型＋CC／B 版本＋里程／C 認證車＋原鈑件／D 銷售賣點
 const title = c => `${c.brand} ${c.name}`;
 const spec = c => [c.trim, c.km ? `跑 ${c.km}公里` : ''].filter(Boolean).join('・');
-const checks = c => [c.cert && '認證車', c.panel && '原鈑件'].filter(Boolean).map(t => `<span>${t}</span>`).join('');
+const checks = c => [c.cert && '認證車', c.panel && '原鈑件', c.oneOwner && '一手車', c.oemService && '原廠保養'].filter(Boolean).map(t => `<span>${t}</span>`).join('');
 const sells = c => c.sell.map(t => `<span class="tag">${t}</span>`).join('');
 const block = (h, a) => a.length ? `<h3>${h}</h3><ul>${a.map(p => `<li>${p}</li>`).join('')}</ul>` : '';
 
