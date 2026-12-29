@@ -36,7 +36,7 @@ const CARS = [
     brand: "Honda", model: "City 1.5 VTi-S", year: 2015, km: "17 萬多", price: 18.8, type: "轎車",
     name: "City 1.5", trim: "VTi-S",
     cert: true, panel: false,
-    sell: ["一手車", "全程原廠保養"],
+    sell: ["一手車", "原廠保養"],
     points: ["方向盤換檔快撥、定速", "電折後視鏡、倒車影像", "方向盤快控鍵"],
     notes: ["一手車，全程原廠保養"],
     loan: "", sold: false
@@ -66,9 +66,9 @@ const CARS = [
     brand: "Nissan", model: "iTiida 1.6 旗艦版", year: 2017, km: "9 萬", price: 26.8, type: "掀背",
     name: "iTiida 1.6", trim: "旗艦版",
     cert: true, panel: true,
-    sell: ["原廠保養", "抬頭顯示"],
+    sell: ["一手車", "原廠保養"],
     points: ["iKey 一鍵啟動", "摸門上鎖／解鎖", "定速巡航、抬頭顯示", "恆溫空調、後座出風口", "衛星導航、數位電視", "胎壓偵測、倒車影像"],
-    notes: [],
+    notes: ["一手車，原廠保養"],
     loan: "銀行可貸 32 萬", sold: false
   },
   {
@@ -76,9 +76,9 @@ const CARS = [
     brand: "Ford", model: "Kuga 2.0T 旗艦版 4WD", year: 2014, km: "13 萬多", price: 18.8, type: "休旅",
     name: "Kuga 2.0T", trim: "旗艦版 4WD",
     cert: true, panel: true,
-    sell: ["全原廠保養", "全景天窗"],
+    sell: ["一手車", "原廠保養"],
     points: ["ACC 主動跟車、車道偏離警示、盲點偵測", "路邊停車輔助", "全景天窗、電動尾門", "後座出風口", "2.0T 渦輪＋四輪驅動"],
-    notes: ["差速器、ABS 通病已更換"],
+    notes: ["一手車，原廠保養", "差速器、ABS 通病已更換"],
     loan: "", sold: false
   },
   {
