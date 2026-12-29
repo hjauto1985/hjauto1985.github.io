@@ -50,6 +50,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdro
 .promise b{color:var(--blue-d);margin-right:2px}
 .notice{margin-top:20px;max-width:760px;background:#fff;border:1px solid var(--line);border-left:4px solid var(--yellow);border-radius:12px;padding:14px 18px}
 .notice h2{font-size:16px;font-weight:900;color:var(--blue-d);margin-bottom:6px}
+.notice .vow{font-size:15px;font-weight:700;color:#d92d20;margin-bottom:8px}
 .notice ol{padding-left:20px;font-size:14px;display:grid;gap:6px}
 .notice li b{display:block;color:var(--blue-d)}
 
@@ -153,6 +154,7 @@ footer strong{color:var(--yellow)}
     <div class="promise"><b>協助</b><span>車貸諮詢</span><span>舊車換購</span><span>SAVE 認證車</span><span>售後車輛保養維修</span></div>
     <div class="notice">
       <h2>購買前須知</h2>
+      <p class="vow">絕對不賣泡水車、調錶車、重大事故車。</p>
       <ol>
         <li><b>車價 10 萬以上</b>附第三方認證報告書。<br>標示「福利價」的車款未附認證。</li>
         <li><b>車價 10 萬內的代步車</b>我們把重點放在引擎、變速箱和實際行駛的車況，所以沒有另外送認證。<br>購買前如果有疑慮，可以自費請 SAVE 來鑑定。</li>
@@ -196,7 +198,7 @@ footer strong{color:var(--yellow)}
   </div>
 </div>
 
-<script src="cars.js?v=42"></script>
+<script src="cars.js?v=43"></script>
 <script>
 const PHOTOS = 4; // 每台車的照片數（img/car{id}_1.jpg ~ _4.jpg）
 const grid = document.getElementById('grid');
