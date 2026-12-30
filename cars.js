@@ -13,6 +13,16 @@
 // 賣掉了：把 sold 改成 true（會顯示「已售出」），或直接刪掉那一段
 const CARS = [
   {
+    id: 109, photos: ["img/car109_p01.jpg","img/car109_p02.jpg","img/car109_p03.jpg","img/car109_p04.jpg","img/car109_p05.jpg","img/car109_p06.jpg","img/car109_p07.jpg","img/car109_p08.jpg","img/car109_p09.jpg"],
+    brand: "Benz", model: "GLK 350", year: 2011, km: "15 萬多", price: 15.8, type: "休旅", badge: "福利價",
+    name: "GLK 350 3.5", trim: "",
+    cert: false, panel: false,
+    sell: ["全景天窗", "四輪驅動"],
+    points: ["四輪驅動", "全景天窗", "皮椅、方向盤快控鍵", "後座冷氣出風口", "倒車雷達、車頂架"],
+    notes: [],
+    loan: "", sold: false
+  },
+  {
     id: 108, photos: ["img/car108_p01.jpg","img/car108_p02.jpg","img/car108_p03.jpg","img/car108_p04.jpg","img/car108_p05.jpg","img/car108_p06.jpg","img/car108_p07.jpg","img/car108_p08.jpg","img/car108_p09.jpg","img/car108_p10.jpg","img/car108_p11.jpg","img/car108_p12.jpg"],
     brand: "Hyundai", model: "ix35 2.0", year: 2015, km: "8 萬多", price: 19.8, type: "休旅",
     name: "ix35 2.0", trim: "",
