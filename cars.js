@@ -13,6 +13,16 @@
 // 賣掉了：把 sold 改成 true（會顯示「已售出」），或直接刪掉那一段
 const CARS = [
   {
+    id: 108, photos: ["img/car108_p01.jpg","img/car108_p02.jpg","img/car108_p03.jpg","img/car108_p04.jpg","img/car108_p05.jpg","img/car108_p06.jpg","img/car108_p07.jpg","img/car108_p08.jpg","img/car108_p09.jpg","img/car108_p10.jpg","img/car108_p11.jpg","img/car108_p12.jpg"],
+    brand: "Hyundai", model: "ix35 2.0", year: 2015, km: "8 萬多", price: 19.8, type: "休旅",
+    name: "ix35 2.0", trim: "",
+    cert: true, panel: true, oemService: true,
+    sell: ["車庫車有鍍膜", "安卓機＋倒車影像"],
+    points: ["升級安卓機＋倒車影像", "升級喇叭", "皮椅、方向盤快控鍵"],
+    notes: ["前車主很顧車，平常停車庫，車身有鍍膜", "全程原廠保養"],
+    loan: "", sold: false
+  },
+  {
     id: 107, photos: ["img/car107_p01.jpg","img/car107_p02.jpg","img/car107_p03.jpg","img/car107_p04.jpg","img/car107_p05.jpg","img/car107_p06.jpg","img/car107_p07.jpg"],
     brand: "Mazda", model: "3 五門 2.0", year: 2010, km: "13 萬多", price: 9.8, type: "掀背",
     name: "3 2.0", trim: "五門",
