@@ -30,7 +30,7 @@ const CARS = [
     sell: ["車庫車有鍍膜", "安卓機＋倒車影像"],
     points: ["升級安卓機＋倒車影像", "升級喇叭", "皮椅、方向盤快控鍵"],
     notes: ["前車主很顧車，平常停車庫，車身有鍍膜", "全程原廠保養"],
-    loan: "", sold: false
+    loan: "", sold: true
   },
   {
     id: 107, photos: ["img/car107_p01.jpg","img/car107_p02.jpg","img/car107_p03.jpg","img/car107_p04.jpg","img/car107_p05.jpg","img/car107_p06.jpg","img/car107_p07.jpg"],
@@ -110,7 +110,7 @@ const CARS = [
     sell: ["變速箱已更換", "Apple CarPlay"],
     points: ["影音主機支援 Apple CarPlay", "倒車顯影"],
     notes: ["變速箱已更換"],
-    loan: "", sold: false
+    loan: "", sold: true
   },
   {
     id: 98, photos: ["img/car98_p01.jpg","img/car98_p02.jpg","img/car98_p03.jpg","img/car98_p04.jpg","img/car98_p05.jpg","img/car98_p06.jpg","img/car98_p07.jpg","img/car98_p08.jpg","img/car98_p09.jpg","img/car98_p10.jpg","img/car98_p11.jpg","img/car98_p12.jpg","img/car98_p13.jpg","img/car98_p14.jpg","img/car98_p15.jpg","img/car98_p16.jpg","img/car98_p17.jpg","img/car98_p18.jpg"],
